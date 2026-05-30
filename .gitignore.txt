@@ -1,0 +1,29 @@
+# Carpetas de compilación de Visual Studio
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+
+# Archivos de logs
+[Ll]og/
+[Ll]ogs/
+
+# Archivos del IDE
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Archivos de ReSharper / Rider
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# Archivos temporales
+*.tmp
+*.swp
+*~
+
+# Paquetes NuGet
+packages/
+*.nupkg
